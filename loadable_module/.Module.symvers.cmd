@@ -1,0 +1,1 @@
+savedcmd_/home/ubuntu/ldd/loadable_module/Module.symvers :=  scripts/mod/modpost -M -m -a      -o /home/ubuntu/ldd/loadable_module/Module.symvers -T /home/ubuntu/ldd/loadable_module/modules.order -i Module.symvers -e 

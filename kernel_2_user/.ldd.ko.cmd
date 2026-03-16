@@ -1,0 +1,1 @@
+savedcmd_/home/ubuntu/ldd/kernel_2_user/ldd.ko := ld -r -m elf_x86_64 -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T scripts/module.lds -o /home/ubuntu/ldd/kernel_2_user/ldd.ko /home/ubuntu/ldd/kernel_2_user/ldd.o /home/ubuntu/ldd/kernel_2_user/ldd.mod.o
